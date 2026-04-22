@@ -7,7 +7,7 @@
           <value>
             <TabSessionState>
               <option name="provider" value="claude" />
-              <option name="sessionId" value="4d59a368-e178-484d-93aa-5f654b3858ed" />
+              <option name="sessionId" value="813c7146-0220-4dd4-8df9-3248acb4b5b5" />
               <option name="cwd" value="$PROJECT_DIR$" />
               <option name="model" value="claude-sonnet-4-6" />
               <option name="permissionMode" value="bypassPermissions" />
